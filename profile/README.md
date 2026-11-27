@@ -1,11 +1,11 @@
-<p align="center"><img src="banner.jpg" alt="Noodle, waving from a bowl of noodles" width="100%"></p>
+<p align="center">
+  <a href="https://asknoodle.ai"><img src="banner.png" alt="Ask Noodle: a safer place for kids to learn and use AI. Made for children aged 6 to 15: homework help that coaches, every question and answer checked, and chats you can read. Noodle waves hello from a bowl." width="100%"></a>
+</p>
 
-# Ask Noodle
+<p align="center">
+  <a href="https://asknoodle.ai"><b>asknoodle.ai</b></a>
+  &nbsp;·&nbsp; <a href="https://asknoodle.ai/how-it-works/">How it works</a>
+  &nbsp;·&nbsp; <a href="https://asknoodle.ai/promises/">Our promises</a>
+</p>
 
-**A safer place for kids to learn and use AI.**
-
-AI made for children aged 6 to 15: homework help that coaches, every question and answer checked, and chats you can read.
-
-[asknoodle.ai](https://asknoodle.ai) · [How it works](https://asknoodle.ai/how-it-works/) · [Our promises](https://asknoodle.ai/promises/)
-
-Made in the UK by Ask Noodle Ltd (company number 17601196).
+<p align="center"><sub>Made in the UK by Ask Noodle Ltd, company number 17601196.</sub></p>
